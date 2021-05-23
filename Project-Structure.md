@@ -2,11 +2,21 @@
 
 Project Name - Digital Greta Mirror V2
 Unity Version - Unity 2020.3.5f1, WebGL Build Target
+Uses Mirror Networking, hence the Project Name
 
 # Project Setup
-Folders
+Relevant Folders
 - Fungus - Dialogue Manager for possible Tutorial Area and Scrapped pre-made Converstation Feature
 - Mirror - Contains Networking Plugin Files
 - Models - All 3D Models
 - Pixelplacement - Contains Surge, a Tweening Addon
 - Prefabs - Re-Used Prefabs (Most Importantly UI and Player Objects) 
+- Plugins - Third Party Script Assets
+- Scenes - Stores all levels
+- Scripts - Stores all scripts
+- ScriptTemplates - Stores Templates for specifically Mirror-Based Scripts
+- Shaders - Custom Shader Graphs and Shaders
+- Sprites - Stores all 2D Assets
+- ThirdParty - Third Party Models/Materials
+- UI - Contains all Button Graphics
+- Vendors - Stores Scriptable Objects that contain vendor information (Unused since implementation of Door Objects instead of vendor tents.)
