@@ -1,1 +1,1 @@
-blabla
+# Important Gameplay Elements:
