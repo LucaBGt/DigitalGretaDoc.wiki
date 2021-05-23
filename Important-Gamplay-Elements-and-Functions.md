@@ -1,7 +1,7 @@
 # Important Gameplay Elements:
 
 1. [Player Object](https://github.com/LucaBGt/DigitalGretaDoc/wiki/The-Player-Object)
-2. [Interactables](interactables)
+2. [Interactables](#interactables)
 
 ## Interactables
 
