@@ -11,7 +11,7 @@ This is the object spawned in by the NetworkManager. In older Versions, the Netw
 
 ## Player Components
 - LOD Group: Manages the Object's Visuals depending on Camera Distance.
-- NetworkIdentity: A Mirror Networking component that registers the object with the NetworkManager (**must never be removed**).
+- NetworkIdentity: A Mirror Networking component that registers the object with the NetworkManager, basically marking an object "unique" in the Network Scene (**must never be removed**). Is required for PlayerScript.
 - NetworkTransform: A Mirror Networking component that tracks the object's position, rotation and scale.
 - PlayerScript: All Player Logic
 
@@ -19,6 +19,7 @@ This is the object spawned in by the NetworkManager. In older Versions, the Netw
 _(Note: All functions are documented in the code itself. There might be some leftovers from the character creation system, which has been replaced.)_
 
 - **playerState**: An enum containing the player's state: Moving, Looking at an Object or in UI. Depending on this state, input does different things.
+- **string tempName/playerName**: tempName is set by the CharacterCreator and playerName is only set when the character is actually spawned in. playerName is a SyncVar, which means that the NetworkManager can control it and is synced over all clients for the object's specific NetworkIdentity, and when the variable is changed
 
 - **OnNameChanged(...)**: Called from the NetworkManager when the player is spawned in to display the player's name.
 - **OnStartLocalPlayer(...)**: Basically like an "Awake" Method for the local player. Used to collect info from the local CharacterCreator and pass it along to the NetworkManager.
