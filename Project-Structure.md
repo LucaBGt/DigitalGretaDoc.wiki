@@ -20,3 +20,14 @@ Relevant Folders
 - ThirdParty - Third Party Models/Materials
 - UI - Contains all Button Graphics
 - Vendors - Stores Scriptable Objects that contain vendor information (Unused since implementation of Door Objects instead of vendor tents.)
+
+# Relevant Scenes
+Scenes/NetworkTest - Testing Grounds for New Features
+Scenes/Debug/TestScene - Original "Schillerplatz" Scene imported from an earlier project
+
+# Important Objects
+
+- Door: Base for all other Door Objects
+- NetworkManager: Manages all Network Objects in a Scene
+- Player: The current PlayerObject, although this may be changed in the future.
+- Target: The red "target" cross spawned by the player
