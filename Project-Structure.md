@@ -29,5 +29,5 @@ Relevant Folders
 
 - **Door**: Base for all other Door Objects
 - **NetworkManager**: Manages all Network Objects in a Scene
-- **Player**: The current PlayerObject, although this may be changed in the future.
+- **2DPlayer**: The current PlayerObject, although this may be changed in the future.
 - **Target**: The red "target" cross spawned by the player
