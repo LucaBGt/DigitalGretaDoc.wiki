@@ -1,4 +1,3 @@
-# The Player Object
 ## The Player Child Objects:
 - 3D: Contains the 3D Model of the player that is culled after a certain distance.
 - 2D: Contains the 2D Model of the player that is culled after a certain distance.
