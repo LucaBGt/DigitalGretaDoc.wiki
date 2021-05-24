@@ -6,4 +6,4 @@ Here is an overview of the current overview pages:
 3. [Issues and Requests](https://github.com/LucaBGt/DigitalGretaDoc/wiki/Issues-and-Requests)
 
 Other stuff:
-[Interesting Collection of Optimization Techniques](https://www.reddit.com/r/Unity3D/comments/njrqhu/big_thread_of_optimization_tips/)
+- [Interesting Collection of Optimization Techniques](https://www.reddit.com/r/Unity3D/comments/njrqhu/big_thread_of_optimization_tips/)
